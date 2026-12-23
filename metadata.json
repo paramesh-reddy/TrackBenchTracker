@@ -1,0 +1,6 @@
+{
+  "name": "TrackBench Equipment Tracker",
+  "description": "A clean full-stack Equipment Tracker with real-time WebSocket updates, JWT authentication, and a complete React + FastAPI + PostgreSQL codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

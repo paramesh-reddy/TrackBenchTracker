@@ -1,0 +1,21 @@
+# Node / React
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment files
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Docker / local database files
+postgres_data/
